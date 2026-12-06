@@ -75,7 +75,7 @@ export default function HomePage() {
               <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-white px-4 py-1.5 text-xs font-semibold text-primary shadow-sm">
                 <span>Đào tạo thực chiến</span>
                 <span aria-hidden="true">•</span>
-                <span>Người đào tạo: Đào Thanh Thảo</span>
+                <span>Người đào tạo: Đào Quốc Thái</span>
               </div>
               <h1 className="mb-5 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl lg:leading-tight">
                 Hướng dẫn sử dụng{" "}
