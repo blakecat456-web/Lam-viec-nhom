@@ -72,15 +72,31 @@ export default function HomePage() {
         <Section className="py-14 sm:py-20">
           <div className="grid items-center gap-10 lg:grid-cols-12">
             <div className="lg:col-span-7">
-              <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-primary/20 bg-white px-3.5 py-1.5 text-xs font-semibold text-primary shadow-sm">
-                <span>Cẩm nang thực chiến</span>
+              <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-primary/25 bg-white px-4 py-1.5 text-xs font-semibold text-primary shadow-sm">
+                <span>Đào tạo thực chiến</span>
                 <span aria-hidden="true">•</span>
-                <span>By Đào Thanh Thảo</span>
+                <span>Người đào tạo: Đào Thanh Thảo</span>
               </div>
               <h1 className="mb-5 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl lg:leading-tight">
                 Hướng dẫn sử dụng{" "}
                 <span className="text-primary">Vibe Code</span> bài bản và hiệu quả
               </h1>
+              <div className="mb-6 flex items-center gap-4 rounded-2xl border border-primary/20 bg-white p-4 shadow-sm sm:max-w-xl">
+                <div
+                  aria-hidden="true"
+                  className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-primary text-base font-bold text-white shadow-sm"
+                >
+                  ĐTT
+                </div>
+                <div>
+                  <p className="text-xs font-semibold uppercase tracking-wider text-primary">
+                    Người đào tạo &amp; Dẫn dắt chương trình
+                  </p>
+                  <p className="text-lg font-bold text-slate-900 sm:text-xl">
+                    Đào Thanh Thảo
+                  </p>
+                </div>
+              </div>
               <p className="mb-8 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
                 Biến ý tưởng thành sản phẩm web hoàn chỉnh bằng cách cộng tác thông
                 minh cùng AI. Nắm vững quy trình 5 bước, công thức viết prompt chuẩn
@@ -115,7 +131,7 @@ export default function HomePage() {
                   <dd className="mt-1 text-xl font-bold text-slate-900">Thực chiến</dd>
                 </div>
                 <div>
-                  <dt className="text-xs font-medium text-slate-500">Tác giả</dt>
+                  <dt className="text-xs font-medium text-slate-500">Người đào tạo</dt>
                   <dd className="mt-1 text-xl font-bold text-primary">
                     Đào Thanh Thảo
                   </dd>
@@ -168,6 +184,66 @@ export default function HomePage() {
           </div>
         </Section>
       </div>
+
+      {/* Giới thiệu người đào tạo */}
+      <Section className="pb-4">
+        <div className="overflow-hidden rounded-2xl border border-primary/20 bg-white shadow-sm">
+          <div className="grid items-center gap-8 p-6 sm:p-10 lg:grid-cols-12">
+            <div className="flex flex-col items-start gap-4 lg:col-span-5">
+              <div className="flex items-center gap-4">
+                <div
+                  aria-hidden="true"
+                  className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-primary text-2xl font-bold text-white shadow-md"
+                >
+                  ĐTT
+                </div>
+                <div>
+                  <span className="inline-flex rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
+                    Người đào tạo chính
+                  </span>
+                  <h2 className="mt-1.5 text-2xl font-bold text-slate-900 sm:text-3xl">
+                    Đào Thanh Thảo
+                  </h2>
+                </div>
+              </div>
+              <p className="text-sm font-medium text-slate-700">
+                Hướng dẫn sử dụng Vibe Code &amp; Ứng dụng AI trong phát triển web thực chiến
+              </p>
+            </div>
+            <div className="space-y-4 lg:col-span-7">
+              <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
+                Với định hướng lấy sản phẩm thực tế làm trọng tâm,{" "}
+                <strong className="font-semibold text-slate-900">
+                  Đào Thanh Thảo
+                </strong>{" "}
+                xây dựng lộ trình Vibe Code giúp người học và các nhóm phát triển
+                làm chủ cách giao tiếp với AI, kiểm soát chặt chẽ cấu trúc dự án và
+                rút ngắn tối đa thời gian từ ý tưởng đến sản phẩm hoàn chỉnh.
+              </p>
+              <div className="grid gap-3 sm:grid-cols-3">
+                <div className="rounded-xl border border-slate-200 bg-slate-50 p-3.5">
+                  <p className="text-xs font-semibold text-primary">Phương pháp</p>
+                  <p className="mt-1 text-sm font-bold text-slate-900">
+                    Thực chiến từng bước
+                  </p>
+                </div>
+                <div className="rounded-xl border border-slate-200 bg-slate-50 p-3.5">
+                  <p className="text-xs font-semibold text-primary">Trọng tâm</p>
+                  <p className="mt-1 text-sm font-bold text-slate-900">
+                    Code sạch &amp; Dễ mở rộng
+                  </p>
+                </div>
+                <div className="rounded-xl border border-slate-200 bg-slate-50 p-3.5">
+                  <p className="text-xs font-semibold text-primary">Đồng hành</p>
+                  <p className="mt-1 text-sm font-bold text-slate-900">
+                    Hỗ trợ 1-1 &amp; Nhóm
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </Section>
 
       {/* Giá trị cốt lõi */}
       <Section title="Tại sao nên làm chủ Vibe Code?">
